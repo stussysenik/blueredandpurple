@@ -70,8 +70,8 @@ const {
         const root = document.documentElement;
         const stored = localStorage.getItem('theme');
         const dark =
-          stored === 'dark' ||
-          (!stored && matchMedia('(prefers-color-scheme: dark)').matches);
+          stored !== 'light' &&
+          (stored === 'dark' || matchMedia('(prefers-color-scheme: dark)').matches);
         root.dataset.theme = dark ? 'dark' : 'light';
       })();
     </script>

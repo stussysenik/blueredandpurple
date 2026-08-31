@@ -77,7 +77,7 @@ export class ThemeToggle extends LitElement {
         aria-label=${isDark ? 'Switch to light theme' : 'Switch to dark theme'}
         @click=${this.toggle}
       >
-        ${isDark ? moonIcon : sunIcon}
+        ${isDark ? sunIcon : moonIcon}
       </button>
     `;
   }
