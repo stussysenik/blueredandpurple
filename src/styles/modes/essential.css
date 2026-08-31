@@ -23,21 +23,21 @@
 }
 
 [data-mode='essential'][data-theme='light'] {
-  --paper: #f7f3ec;
-  --paper-1: #efeae0;
-  --ink: #16130f;
-  --ink-1: #3d3a34;
-  --ink-2: #6e6a61;
-  --ink-3: #a8a399;
-  --line: #d7d0c4;
+  --paper: #ffffff;
+  --paper-1: #f0f0f0;
+  --ink: #000000;
+  --ink-1: #333333;
+  --ink-2: #666666;
+  --ink-3: #999999;
+  --line: #e0e0e0;
 }
 
 [data-mode='essential'][data-theme='dark'] {
-  --paper: #16130f;
-  --paper-1: #1e1a15;
-  --ink: #f7f3ec;
-  --ink-1: #d8d3c9;
-  --ink-2: #a8a399;
-  --ink-3: #6e6a61;
-  --line: #33302a;
+  --paper: #000000;
+  --paper-1: #111111;
+  --ink: #ffffff;
+  --ink-1: #cccccc;
+  --ink-2: #999999;
+  --ink-3: #666666;
+  --line: #222222;
 }

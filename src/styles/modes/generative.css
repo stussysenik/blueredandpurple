@@ -27,21 +27,21 @@
 }
 
 [data-mode='generative'][data-theme='light'] {
-  --paper: #ffffff; /* white background — also the shader's duotone shadow (paper) */
-  --paper-1: #f4f1ea; /* elevation inverts: a soft recessed tint separates panels from the white field (shadow is none here) */
-  --ink: #16130f;
-  --ink-1: #3d3a34;
-  --ink-2: #6e6a61;
-  --ink-3: #a8a399;
-  --line: #e4ded3; /* eased lighter to hold a barely-there divider weight against pure white */
+  --paper: #ffffff; /* pure white — also the shader's duotone shadow (paper) */
+  --paper-1: #f0f0f0; /* elevation: recessed tint separates panels from the white field */
+  --ink: #000000; /* pure black for maximum contrast */
+  --ink-1: #333333;
+  --ink-2: #666666;
+  --ink-3: #999999;
+  --line: #e0e0e0; /* divider weight against pure white */
 }
 
 [data-mode='generative'][data-theme='dark'] {
-  --paper: #0e0c0a;
-  --paper-1: #171410;
-  --ink: #f7f3ec;
-  --ink-1: #d8d3c9;
-  --ink-2: #a8a399;
-  --ink-3: #6e6a61;
-  --line: #2a2722;
+  --paper: #000000; /* pure black */
+  --paper-1: #111111;
+  --ink: #ffffff; /* pure white for maximum contrast */
+  --ink-1: #cccccc;
+  --ink-2: #999999;
+  --ink-3: #666666;
+  --line: #222222;
 }
