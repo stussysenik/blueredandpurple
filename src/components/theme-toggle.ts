@@ -5,7 +5,7 @@ import { getStore, type Theme } from '../state/store';
 // Bare glyphs — no chrome, no fill; stroke follows currentColor (--ink). The
 // icon shows the *current* theme; the label describes the *action*.
 const sunIcon = svg`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.1" /><path d="M12 2.6v2.4M12 19v2.4M4.3 4.3l1.7 1.7M18 18l1.7 1.7M2.6 12H5M19 12h2.4M4.3 19.7l1.7-1.7M18 6l1.7-1.7" /></svg>`;
-const moonIcon = svg`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.4A8 8 0 1 1 9.6 4 6.2 6.2 0 0 0 20 14.4z" /></svg>`;
+const moonIcon = svg`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 14.5A7 7 0 0 1 9.5 6a5.5 5.5 0 1 0 8.5 8.5z" /></svg>`;
 
 // Pinned island (SPEC layer table): always visible, re-skins with the kernel
 // via inherited custom properties, persists through the store's commit. Browser
@@ -84,7 +84,7 @@ export class ThemeToggle extends LitElement {
         aria-label=${isDark ? 'Switch to light theme' : 'Switch to dark theme'}
         @click=${this.toggle}
       >
-        ${isDark ? moonIcon : sunIcon}
+        ${isDark ? sunIcon : moonIcon}
       </button>
     `;
   }

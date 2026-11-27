@@ -50,8 +50,8 @@ const INQUIRY = 'mailto:hi@blueredandpurple.world';
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex, nofollow" />}
     <!-- theme-color follows the paper core, never a forbidden hue (color law) -->
-    <meta name="theme-color" content="#F7F3EC" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#16130F" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link
       rel="preload"
@@ -80,8 +80,8 @@ const INQUIRY = 'mailto:hi@blueredandpurple.world';
         const root = document.documentElement;
         const stored = localStorage.getItem('theme');
         const dark =
-          stored === 'dark' ||
-          (!stored && matchMedia('(prefers-color-scheme: dark)').matches);
+          stored !== 'light' &&
+          (stored === 'dark' || matchMedia('(prefers-color-scheme: dark)').matches);
         root.dataset.theme = dark ? 'dark' : 'light';
       })();
     </script>
